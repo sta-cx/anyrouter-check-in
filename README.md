@@ -122,7 +122,7 @@ AnyRouter 自 2026-11 升级到新版 NewAPI：面板不再使用旧 `session` C
 
 ## 执行时间
 
-- 脚本每 12 小时执行一次（1. action 无法准确触发，基本延时 1~1.5h；2. 目前观测到 anyrouter 的签到是每 24h 而不是零点就可签到）
+- 脚本每天北京时间 08:30（UTC 00:30）执行一次；GitHub Actions 定时触发可能延迟，且目前观测到 anyrouter 的签到是每 24h 而不是零点就可签到
 - 新版流程先读取服务端 `GET /api/user/checkin` 的 `checked_in_today`；今日已签到则不会重复提交，重复签到响应也按成功处理
 - 你也可以随时手动触发签到
 
